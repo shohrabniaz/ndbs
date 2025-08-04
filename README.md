@@ -1,4 +1,4 @@
-# NTT DATA Business systems
+# DATA Business systems
 The recommended infrastructure is a DM infrastructure based on a standard reference architecture and based on AWS Managed Services.
 
 # How to run Terraform Code
